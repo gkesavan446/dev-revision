@@ -130,4 +130,6 @@
 
 // promise, race, allSettled and other types
 
-// XMLHttpRequest: 
+// XMLHttpRequest:
+
+// callback, callback hell, promise, async await, thenables then catch
