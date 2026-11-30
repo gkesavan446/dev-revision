@@ -133,3 +133,5 @@
 // XMLHttpRequest:
 
 // callback, callback hell, promise, async await, thenables then catch
+
+// output based question
