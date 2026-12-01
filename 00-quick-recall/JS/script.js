@@ -136,4 +136,4 @@
 
 // output based question
 
-// blocks, temporal deadzone, hoisting
+// blocks (scope), temporal deadzone, hoisting
