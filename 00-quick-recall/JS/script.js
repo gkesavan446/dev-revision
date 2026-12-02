@@ -137,3 +137,6 @@
 // output based question
 
 // blocks (scope), temporal deadzone, hoisting
+
+// array methods, string methods, object methods
+
