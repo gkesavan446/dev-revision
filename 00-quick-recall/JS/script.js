@@ -140,3 +140,4 @@
 
 // array methods, string methods, object methods
 
+// object literals, types of function
