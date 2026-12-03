@@ -140,4 +140,4 @@
 
 // array methods, string methods, object methods
 
-// object literals, types of function
+// template literals, types of function, difference between arrow and named function hoisting nature
