@@ -143,3 +143,5 @@
 // template literals, types of function, difference between arrow and named function hoisting nature
 
 // object and array destructuring, class constructors, super, # realated to class basics
+
+// ES6 features and ES7...
