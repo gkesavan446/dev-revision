@@ -145,3 +145,5 @@
 // object and array destructuring, class constructors, super, # realated to class basics
 
 // ES6 features and ES7...
+
+// operators like nullish ?? && ...(spread and rest)
