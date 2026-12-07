@@ -147,3 +147,5 @@
 // ES6 features and ES7...
 
 // operators like nullish ?? && ...(spread and rest)
+
+// while loop and do while loop
