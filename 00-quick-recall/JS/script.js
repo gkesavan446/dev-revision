@@ -149,3 +149,5 @@
 // operators like nullish ?? && ...(spread and rest)
 
 // while loop and do while loop
+
+// factory function and generator function overview
