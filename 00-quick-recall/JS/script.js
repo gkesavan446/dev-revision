@@ -151,3 +151,5 @@
 // while loop and do while loop
 
 // factory function and generator function overview
+
+// var let const
