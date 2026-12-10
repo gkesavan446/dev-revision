@@ -153,3 +153,5 @@
 // factory function and generator function overview
 
 // var let const
+
+// Implicit and Explicit type coerection
