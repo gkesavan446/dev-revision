@@ -155,3 +155,5 @@
 // var let const
 
 // Implicit and Explicit type coerection
+
+// Map, Set, WeakMap and WeakSet 
