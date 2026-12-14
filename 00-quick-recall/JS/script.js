@@ -156,4 +156,6 @@
 
 // Implicit and Explicit type coerection
 
-// Map, Set, WeakMap and WeakSet 
+// Map, Set, WeakMap and WeakSet
+
+// What is the difference between function declarations, function expressions, and arrow functions?
