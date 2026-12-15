@@ -193,3 +193,18 @@ document.body.appendChild(btn);
 
 // console.log(fibonacci(7));
 
+const employees = [
+    { name: "John", department: "IT" },
+    { name: "David", department: "HR" },
+    { name: "Alex", department: "IT" },
+    { name: "Sam", department: "HR" }
+];
+
+const groupedEmployees = Object.groupBy(
+    employees,
+    employee => employee.department
+);
+
+console.log(groupedEmployees);
+
+
