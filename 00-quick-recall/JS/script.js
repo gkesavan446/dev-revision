@@ -159,3 +159,37 @@
 // Map, Set, WeakMap and WeakSet
 
 // What is the difference between function declarations, function expressions, and arrow functions?
+
+
+const btn = document.createElement("button");
+
+btn.innerText = "I am button created using DOM"
+
+btn.addEventListener('click', () => {
+    console.log("Hello World");
+})
+
+document.body.appendChild(btn);
+
+
+// factorial of 5
+
+// function factorial(n) {
+//     if (n == 0 || n == 1) {
+//         return 1
+//     }
+//     return n * factorial(n - 1)
+// }
+// console.log(factorial(5));
+
+
+// function fibonacci(n) {
+//     if (n <= 1) {
+//         return n
+//     }
+
+//     return fibonacci(n - 1) + fibonacci(n - 2)
+// }
+
+// console.log(fibonacci(7));
+
