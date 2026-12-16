@@ -193,18 +193,29 @@ document.body.appendChild(btn);
 
 // console.log(fibonacci(7));
 
-const employees = [
-    { name: "John", department: "IT" },
-    { name: "David", department: "HR" },
-    { name: "Alex", department: "IT" },
-    { name: "Sam", department: "HR" }
-];
+// const employees = [
+//     { name: "John", department: "IT" },
+//     { name: "David", department: "HR" },
+//     { name: "Alex", department: "IT" },
+//     { name: "Sam", department: "HR" }
+// ];
 
-const groupedEmployees = Object.groupBy(
-    employees,
-    employee => employee.department
-);
+// const groupedEmployees = Object.groupBy(
+//     employees,
+//     employee => employee.department
+// );
 
-console.log(groupedEmployees);
+// console.log(groupedEmployees);
 
+
+// function getData() {
+
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             resolve("Data Received!!!");
+//         })
+//     })
+// }
+
+// getData().then((result) => console.log(result)).catch((error) => console.log("error", error));
 
