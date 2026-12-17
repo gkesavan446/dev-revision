@@ -219,3 +219,117 @@ document.body.appendChild(btn);
 
 // getData().then((result) => console.log(result)).catch((error) => console.log("error", error));
 
+
+//Coding Exercises
+
+
+// 1 Reverse a string without using the built-in reverse() method.
+
+// const myName = "kesavan";
+// let result = ""
+// for (let i = myName.length - 1; i >= 0; i--) {
+//     result += myName[i]
+// }
+// console.log(result);
+
+
+// 2 Check whether a string is a palindrome.
+
+// function isPalindrome(str) {
+//     let reversedStr = ""
+//     for (let i = str.length - 1; i >= 0; i--) {
+//         reversedStr += str[i]
+//     }
+//     return reversedStr == str
+// }
+// console.log(isPalindrome("suxus"));
+// console.log(isPalindrome("suxdxus"));
+
+
+// function isPalindromeSentence(str) {
+//     let reversedStr = ""
+
+//     for (let i = 0; i < str.length; i++) {
+//         if (str[i] !== " ") {
+//             reversedStr += str[i].toLowerCase()
+//         }
+//     }
+
+//     return reversedStr == reversedStr.split("").reverse().join("")
+// }
+// console.log(isPalindromeSentence("a man is sinam a"));
+// console.log(isPalindromeSentence("A man is sinam a"));
+
+
+// 3 Count the frequency of each character in a string.
+
+// const frequencyStr = "kesavan is a goodboy"
+
+// function checkFrequency(str) {
+//     let arr = str.split(" ").join(" ").split("").reduce((acc, cur) => {
+//         if (!acc[cur]) {
+//             acc[cur] = 0
+//         }
+//         acc[cur] = acc[cur] + 1
+//         return acc
+//     }, {})
+//     return arr
+// }
+// console.log(checkFrequency(frequencyStr))
+
+
+// 4 Find the second-largest distinct number in an array.
+
+// function secondLargest(arr) {
+//     let largest = -Infinity
+//     let secondLargest = -Infinity
+//     for (let i = 0; i < arr.length; i++) {
+//         if (arr[i] > largest) {
+//             secondLargest = largest
+//             largest = arr[i];
+//         } else if (arr[i] > secondLargest && arr[i] < largest) {
+//             secondLargest = arr[i]
+//         }
+//     }
+//     return secondLargest == -Infinity ? null : secondLargest
+// }
+// console.log(secondLargest([10, 20, 30, 40, 50]));
+// console.log(secondLargest([10, 20, 30, 40, 50, 60]));
+// console.log(secondLargest([5, 5, 5]));
+
+
+// 5 Remove duplicates from an array without using Set.
+
+// const arr1 = [10, 20, 20, 30, 30, 40, 50];
+
+// function removeDuplicate(arr) {
+//     let res = arr.filter((num, ind) => arr.indexOf(num) == ind)
+//     return res
+// }
+// console.log(removeDuplicate(arr1));
+
+// function removeDuplicate(arr) {
+//     let uniqueArr = []
+//     for (let i = 0; i < arr.length; i++) {
+
+//         if (!uniqueArr.includes(arr[i])) {
+//             uniqueArr.push(arr[i])
+//         }
+//     }
+//     return uniqueArr
+// }
+// console.log(removeDuplicate(arr1));
+
+
+// function removeDuplicate(arr) {
+//     let res = arr.reduce((acc, cur) => {
+//         if (!acc.includes(cur)) {
+//             acc.push(cur)
+//         }
+//         return acc
+//     }, [])
+//     return res
+// }
+// console.log(removeDuplicate(arr1));
+
+
