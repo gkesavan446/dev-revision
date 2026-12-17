@@ -671,7 +671,34 @@ document.body.appendChild(btn);
 // Write a polyfill for bind() or explain how you would implement one.
 
 
+// function greet(city, country) {
+//     return `Welcome ${this.name}, to our ${city}, ${country}`
+// }
 
+// const obj = { name: "Kesav" }
+
+// const greetMsg = greet.bind(obj, "Chennai");
+
+// console.log(greetMsg("India"));
+
+// bind polyfill
+
+// Function.prototype.myBind = function (context, ...args) {
+//     let originalFunc = this
+//     return (...newArgs) => {
+//         return originalFunc.apply(context, [...args, ...newArgs]);
+//     }
+// }
+
+// function greet(city, country) {
+//     return `Welcome ${this.name}, to our ${city}, ${country}`
+// }
+
+// const obj = { name: "Kesav" }
+
+// const greetMsg = greet.myBind(obj, "Chennai");
+
+// console.log(greetMsg("India"));
 
 
 
