@@ -702,3 +702,7 @@ document.body.appendChild(btn);
 
 
 
+// one practical example for debounce and throttling
+
+
+
