@@ -228,6 +228,17 @@ db.orders.aggregate([
     }
 ])
 
+
+db.ordercheck.aggregate([
+    { $match: { status: "urgent" } },
+    {
+        $group: {
+            "_id": "$productName",
+            "Total": { $sum: "$quantity" }
+        }
+    }
+])
+
 // Update //always try with find statement first
 
 db.newmongo.updateMany({}, { $set: { language: "English" } })
@@ -295,6 +306,19 @@ db.User.aggregate([
 // totalProducts per category
 // averagePrice per category
 // Sort categories by averagePrice (highest first)
+
+db.products.aggregate([
+    {
+        $group: {
+            "_id": "$category",
+            "productsCount": { $sum: 1 },
+            "Average": { $avg: "$price" }
+        }
+    },
+    {
+        $sort: { Average: 1 }
+    }
+])
 
 
 db.products.insertMany([
