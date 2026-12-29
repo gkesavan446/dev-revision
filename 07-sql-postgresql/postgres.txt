@@ -1,0 +1,2 @@
+// CRUD commands
+// common commands like on delete cascade, is null, returning * ....etc
