@@ -1,0 +1,28 @@
+github congiguration to vscode
+
+
+
+
+1. What is Git, and how is it different from GitHub?
+
+
+
+
+
+2. Explain git init, git clone, git add, git commit, and git push.
+3. What is the difference between git pull and git fetch?
+4. What is a branch?
+5. How do you resolve a merge conflict?
+6. What is the difference between merge and rebase?
+7. What is a pull request?
+8. How do .gitignore files work?
+9. How do you remove a secret accidentally committed to a repository?
+10. What is the difference between git revert and git reset?
+11. How do you recover a commit using git reflog?
+12. How would you work with feature branches?
+13. Why should you avoid committing node_modules and environment files?
+14. What is semantic versioning?
+15. How would you deploy a React frontend and Node.js backend?
+16. How would you diagnose a build that works locally but fails in deployment?
+17. How would you organize environment variables across development and production?
+18. How would you roll back a faulty deployment?

@@ -1,2 +1,5 @@
 // CRUD commands
 // common commands like on delete cascade, is null, returning * ....etc
+
+Referential integrity is a database concept that ensures
+ relationships between tables remain valid and consistent.
