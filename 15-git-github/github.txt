@@ -1,28 +1,247 @@
 github congiguration to vscode
 
 
-
+========================================================
 
 1. What is Git, and how is it different from GitHub?
 
+Git is a version control system, while GitHub is an online platform
+ that hosts Git repositories and helps developers collaborate
 
-
-
+=============================================
 
 2. Explain git init, git clone, git add, git commit, and git push.
+
+git init - Git initializes a repository inside your project folder, It creates a hidden .git directory.
+Git can now track changes in your project.
+
+git clone - Copy an existing repository
+
+git add - stage your commits
+
+git commit – Save a version of your changes
+
+git push – Upload your commits to GitHub
+
+
+==========================================================
 3. What is the difference between git pull and git fetch?
+
+git fetch downloads the latest changes from a remote repository but does not merge them into your current branch.
+
+git pull downloads the latest changes and integrates them into your current branch.
+
+
+git fetch = Check and download what's new.
+
+git pull = Check, download, and integrate what's new.
+
+
+
+Command                    Meaning
+
+git remote -v - Show remote repository URLs
+
+git branch - Show local branches
+
+git branch -r - Show remote-tracking branches
+
+git branch -a - Show local and remote-tracking branches
+
+git fetch origin - Download updates from origin
+
+git pull origin main - Fetch and integrate origin's main branch
+
+git push origin main - Push local main to origin's main
+
+================================================
 4. What is a branch?
+
+A branch in Git is an independent line of development within a repository.
+ It allows you to work on new features or fix bugs without directly affecting the main codebase.
+
+Command                   Purpose
+
+git branch                List local branches
+
+git branch feature           Create a branch
+
+git switch feature         Switch branches
+
+git switch -c feature       Create and switch
+
+git merge feature          Merge a branch
+
+git branch -d feature      Delete a merged branch
+
+git branch -a          List local and remote-tracking branches
+
+
+===============================================
 5. How do you resolve a merge conflict?
+
+A merge conflict in Git occurs when Git cannot automatically combine changes from two branches.
+ This usually happens when two developers modify the same part of a file differently.
+
+ Useful commands when resolving conflicts
+
+Command                       Purpose
+
+git status              Check conflicting files
+
+git diff                 View differences
+
+git add .                   Stage resolved changes
+
+git merge --abort       Cancel the merge and return to the pre-merge state
+
+git commit          Complete the merge if a merge commit is required
+===============================================
 6. What is the difference between merge and rebase?
+
+Git merge and Git rebase are two ways to integrate changes from one branch into another.
+
+The main difference is:
+
+Merge: Combines the changes from two branches and preserves their existing history.
+
+Rebase: Moves your branch's commits onto the latest commit of another branch, creating a more linear history.
+
+
+Merge: Bring two branches together while preserving their development history.
+
+Rebase: Replay one branch's commits on top of another branch to create a linear history.
+
+===============================================
 7. What is a pull request?
+
+A Pull Request (PR) is a way to propose changes to a codebase and ask other developers
+ to review and approve those changes before they are merged into the main project.
+
+Pull requests are commonly used in Git and GitHub (also GitLab and Bitbucket).
+
+===============================================
 8. How do .gitignore files work?
+
+A .gitignore file tells Git which files and folders it should ignore when tracking changes in a repository.
+
+===============================================
 9. How do you remove a secret accidentally committed to a repository?
+
+
+
+===============================================
 10. What is the difference between git revert and git reset?
+
+Both git revert and git reset are used to undo changes in Git, but they work very differently.
+
+The main difference is:
+
+git revert undoes a commit by creating a new commit.
+
+git reset moves the current branch pointer to an earlier commit, changing the branch history.
+
+revert = Undo changes by adding another commit.
+
+reset = Move the branch backwards.
+
+===============================================
 11. How do you recover a commit using git reflog?
+
+git reflog helps you recover commits that seem to have been lost after commands like
+ git reset, git commit --amend, or switching branches.
+
+ git log shows the commit history reachable from the current reference.
+
+git reflog shows where HEAD and references have pointed previously.
+
+===============================================
 12. How would you work with feature branches?
+
+A feature branch is a separate branch created to develop a new feature 
+or make changes without affecting the main codebase.
+
+# 1. Update main
+git switch main
+git pull origin main
+
+# 2. Create feature branch
+git switch -c feature/user-login
+
+# 3. Make changes and commit
+git add .
+git commit -m "Add user login functionality"
+
+# 4. Push feature branch
+git push -u origin feature/user-login
+
+# 5. Create Pull Request on GitHub
+# 6. Get code review and merge
+
+# 7. Update main after merging
+git switch main
+git pull origin main
+
+# 8. Delete local feature branch
+git branch -d feature/user-login
+
+===============================================
 13. Why should you avoid committing node_modules and environment files?
+
+"I avoid committing node_modules because it increases repository size and contains
+ dependencies that can be reinstalled using the package manager. I avoid 
+ committing .env files because they contain sensitive information such as API keys,
+  database credentials, and secrets. Instead, I add both to .gitignore, commit the
+   dependency lock file for consistent installations, and provide an .env.example file
+    so other developers know which environment variables are required."
+
+===============================================
 14. What is semantic versioning?
+
+Semantic Versioning (SemVer) is a standard way of assigning version numbers to software
+ so developers can understand the type and impact of changes in a release.
+
+These symbols have different meanings:
+
+^4.18.2 — Allows compatible updates, generally minor and patch updates within major version 4.
+~7.5.0 — Allows patch updates within the 7.5 minor version.
+2.8.5 — Uses the exact specified version.
+
+===============================================
 15. How would you deploy a React frontend and Node.js backend?
+===============================================
 16. How would you diagnose a build that works locally but fails in deployment?
+===============================================
 17. How would you organize environment variables across development and production?
+===============================================
 18. How would you roll back a faulty deployment?
+
+If a deployment introduces bugs, crashes the application,
+ or breaks important functionality, I would roll back to the last known
+  stable version to restore service quickly.
+
+My priority would be to minimize downtime and avoid losing user data.
+===============================================
+
+
+11. Web fundamentals, HTTP, and browser APIs
+1. Explain the request-response lifecycle from browser to backend.
+2. What is DNS?
+3. What happens when you enter a URL in the browser?
+4. Explain HTTP versus HTTPS.
+5. What is TLS?
+6. Compare cookies, localStorage, and sessionStorage.
+7. What is the difference between client-side and server-side validation?
+8. Explain CORS and preflight requests.
+9. What is the same-origin policy?
+10. What are HTTP headers?
+11. Explain status codes 200, 201, 204, 301, 302, 400, 401, 403, 404, 409, 422, 429, and 500.
+12. What is caching, and what are Cache-Control and ETag?
+13. What is the difference between cookies with HttpOnly, Secure, and SameSite attributes?
+14. What is the difference between authentication and authorization?
+15. What is the difference between WebSockets, HTTP polling, and Server-Sent Events?
+16. What are accessibility and responsive-design considerations for web applications?
+17. What are XSS and CSRF?
+18. What is content security policy?
+19. How would you debug a request that fails in the browser but works in Postman?
+20. What happens if the client disconnects while the server is processing a request?
