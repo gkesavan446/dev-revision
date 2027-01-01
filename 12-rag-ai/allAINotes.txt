@@ -1,0 +1,883 @@
+
+1. What is Artificial Intelligence (AI)?
+Artificial Intelligence (AI) is a technology that enables computers and machines to perform
+tasks that normally require human intelligence.
+
+Narrow AI (ANI) - Designed for specific tasks - Chatbots, face recognition
+
+General AI (AGI) - Human-level intelligence across different tasks - Not yet achieved
+
+Super AI (ASI) - Intelligence exceeding human capabilities - Hypothetical
+
+
+Artificial Intelligence (AI)
+        |
+        v
+Machine Learning (ML)
+        |
+        v
+Deep Learning (DL)
+        |
+        v
+Large Language Models (LLMs)
+
+==============================
+
+What is Machine Learning?
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn
+from data and improve their performance without being explicitly programmed for every task.
+
+example: 
+Imagine teaching a computer to identify spam emails.
+Instead of writing rules for every possible spam email, we provide
+the computer with thousands of examples of spam and legitimate emails.
+
+Key difference:
+Traditional programming: Humans write specific rules for the computer.
+Machine Learning: The computer learns patterns from data.
+
+There are three types of machine learning:-
+
+Types of Machine Learning.
+
+1. Supervised Learning
+2. Unsupervised Learning
+3. Reinforcement Learning
+
+1. Supervised Learning
+Definition: The computer learns from labelled data, where the correct answers are already provided.
+
+example: 
+
+Email                                  Label
+
+Win a free iPhone!                      Spam
+
+Meeting scheduled for tomorrow          Not Spam
+
+Claim your cash prize!                  Spam
+
+Project report attached                 Not Spam
+
+The computer learns patterns from these examples and predicts whether a new email is spam.
+
+2. Unsupervised Learning
+Definition: The computer learns patterns from data without
+being given predefined labels or correct answers.
+
+Example: Customer grouping
+Imagine an online shopping company has thousands of customers.
+It provides customer purchase information to an ML model.
+The model automatically identifies groups such as:
+
+Group A: Customers who frequently purchase electronics.
+Group B: Customers who frequently purchase clothing.
+Group C: Customers who frequently purchase groceries.
+
+3. Reinforcement Learning
+Definition: The computer learns by interacting with an environment and
+receiving rewards or penalties based on its actions
+
+Example: Teaching a computer to play chess
+The computer makes a move.
+It observes the result.
+Good decisions contribute to rewards.
+Poor decisions can lead to penalties.
+Over time, it learns strategies to improve its performance.
+
+What is Deep Learning?
+Deep Learning (DL) is a subset of Machine Learning that uses artificial neural networks
+with multiple layers to learn complex patterns from large amounts of data.
+
+In simple terms, Deep Learning helps computers learn more complicated things,
+such as recognising faces, understanding speech, identifying objects, and processing language.
+
+1. Simple example
+Imagine teaching a computer to recognise a cat.
+You provide thousands of cat images.
+
+The Deep Learning model gradually learns to identify:
+Basic patterns such as lines and edges.
+Shapes such as ears and eyes.
+Complex features such as a cat's face.
+Overall patterns that help identify a cat.
+
+How does Deep Learning work?
+Deep Learning uses something called an Artificial Neural Network (ANN).
+The more layers a neural network has, the more complex patterns it can potentially learn.
+
+
+Artificial Neural Networks (ANN)
+Neural Networks and how they work?
+An Artificial Neural Network (ANN) is a computing model inspired by the way biological neurons
+in the human brain communicate.
+It consists of interconnected artificial neurons that process information and learn patterns from data.
+
+Log in
+Sign up for free
+What is a large language model (LLM)?
+
+A Large Language Model (LLM) is a type of artificial intelligence (AI) that is trained on enormous amounts of text and other data to understand and generate human-like language.
+
+In simple terms, an LLM is an AI system that can read, understand patterns in language, and generate responses to questions or instructions.
+
+How does an LLM work?
+An LLM works through four main steps:
+
+Training: It learns from large amounts of text, such as books, articles, websites, and other written material.
+
+Pattern recognition: It learns relationships between words, sentences, concepts, and ideas.
+
+Prediction: When given a prompt, it predicts the most appropriate next token (a word or part of a word).
+
+Response generation: It generates a response one token at a time until the answer is complete.
+
+How Do Large Language Models Work? | Manthan Patel
+ 
+Why is it called a Large Language Model?
+Each word has a specific meaning:
+
+Large: It is trained using enormous datasets and often contains billions of parameters.
+
+Language: It works primarily with human language, including text and sometimes other modalities.
+
+Model: It is a mathematical system that learns patterns from data and uses them to make predictions.
+
+Examples of LLMs
+Some popular LLMs include:
+
+LLM
+
+Developer
+
+GPT
+
+OpenAI
+
+Gemini
+
+Google
+
+Claude
+
+Anthropic
+
+Llama
+
+Meta
+
+DeepSeek
+
+DeepSeek
+
+What can an LLM do?
+Person interacting with a chatbot in a smartphone. Robot answer customer in chatbot service. Dialog between AI assistant. Artificial intelligence talking, answering questions. Vector illustration
+ 
+Answer questions
+
+Explain concepts and provide information.
+
+Linux Kernel and Driver Development Services | Integra Sources
+ 
+Generate code
+
+Write, explain, and debug programming code.
+
+The Future of Content Moderation
+ 
+Create content
+
+Write emails, reports, articles, and summaries.
+
+Diverse friends translating online conversation
+ 
+Translate languages
+
+Translate and explain text in different languages.
+
+What is the technology behind an LLM?
+Most modern LLMs are based on a deep-learning architecture called the Transformer.
+
+Important concepts include:
+
+Neural networks: Computational systems inspired by how biological brains process information.
+
+Tokens: Small units of text that the model processes.
+
+Parameters: Numerical values learned during training.
+
+Attention mechanism: Helps the model understand which parts of the input are important in relation to other parts.
+
+Training: The process of adjusting parameters to improve predictions.
+
+An important limitation
+An LLM does not necessarily understand information in the same way humans do. It generates responses based on learned patterns and can sometimes produce incorrect or misleading information. This is commonly called an AI hallucination.
+
+Simple example
+Suppose you enter:
+
+“The capital of India is…”
+
+An LLM uses patterns learned during training to predict the next token:
+
+“New Delhi.”
+
+It does this using mathematical computations rather than simply looking up a memorized answer.
+
+In summary: An LLM is a powerful AI model that learns patterns from massive amounts of data and uses those patterns to understand and generate language.
+
+Would you like to learn how an LLM is built, from data collection and tokenization to training and deployment?
+
+
+ok before we get into LLM, we go from the fundamentals of AI, start of what is AI, with brief and simple explanations
+
+Absolutely! Let's start from the very basics and gradually build our understanding of AI, eventually moving towards Machine Learning, Deep Learning, and Large Language Models (LLMs).
+
+I'll keep the explanations simple, brief, and beginner-friendly, with practical examples.
+
+1. What is Artificial Intelligence (AI)?
+Artificial Intelligence (AI) is a technology that enables computers and machines to perform tasks that normally require human intelligence.
+
+These tasks include:
+
+Learning from experience.
+
+Understanding language.
+
+Recognising images and objects.
+
+Solving problems.
+
+Making decisions.
+
+Predicting outcomes.
+
+Simple example:
+
+Imagine you use Google Maps to find the fastest route to your destination.
+
+AI can analyse traffic conditions, road information, and travel patterns to suggest the best route.
+
+AI for People Who Don’t ‘Get’ Tech: A Friendly Starter Guide | by Muhammad Abdullah | Medium
+ 
+2. Real-world examples of AI
+Here are some AI applications you may already use:
+
+Application
+
+How AI is used
+
+Google Maps
+
+Predicts traffic and suggests routes
+
+YouTube
+
+Recommends videos
+
+Face Unlock
+
+Recognises your face
+
+ChatGPT
+
+Understands and generates text
+
+Netflix
+
+Recommends movies and shows
+
+Self-driving cars
+
+Recognises roads, vehicles and pedestrians
+
+3. How does AI work? (Basic idea)
+At a high level, AI systems follow this process:
+
+Input
+
+Data provided to the AI system
+
+Processing
+
+AI analyses the input using its model
+
+Output
+
+AI generates a result or prediction
+
+Example: Email spam detection
+
+Input: You receive an email.
+
+Processing: AI analyses the email's content and patterns.
+
+Output: It identifies whether the email is spam or legitimate.
+
+4. Different types of AI
+AI is a broad field. It can be classified into three conceptual categories based on capability:
+
+Type
+
+Meaning
+
+Example
+
+Narrow AI (ANI)
+
+Designed for specific tasks
+
+Chatbots, face recognition
+
+General AI (AGI)
+
+Human-level intelligence across different tasks
+
+Not yet achieved
+
+Super AI (ASI)
+
+Intelligence exceeding human capabilities
+
+Hypothetical
+
+Most AI applications we use today belong to Narrow AI.
+
+5. Important: AI is a broader field
+Before learning LLMs, understand this relationship:
+
+Artificial Intelligence (AI)
+
+Machine Learning (ML)
+
+Deep Learning (DL)
+
+Large Language Models (LLMs)
+
+Think of it as nested areas of technology:
+
+AI is the broad field.
+
+ML is a subset of AI.
+
+DL is a subset of ML.
+
+LLMs are a type of deep-learning model.
+
+We will understand each of these step by step.
+
+Learning roadmap
+Current
+topic
+ What is Artificial Intelligence?
+
+What is Machine Learning?
+
+Types of Machine Learning.
+
+What is Deep Learning?
+
+Neural Networks and how they work.
+
+Natural Language Processing (NLP).
+
+What are Transformers?
+
+What are Large Language Models (LLMs)?
+
+How are LLMs trained?
+
+How does ChatGPT work?
+
+Next, let's understand Machine Learning (ML) — how computers learn from data instead of being explicitly programmed for every single task.
+
+
+ok
+
+Great! Let's move to the next topic.
+
+2. What is Machine Learning (ML)?
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn from data and improve their performance without being explicitly programmed for every task.
+
+Simple example:
+
+Imagine teaching a computer to identify spam emails.
+
+Instead of writing rules for every possible spam email, we provide the computer with thousands of examples of spam and legitimate emails.
+
+The computer learns patterns from these examples and uses them to identify new spam emails.
+
+The AI toolbox: from traditional to generative models | CloudX
+ 
+Key difference:
+
+Traditional programming: Humans write specific rules for the computer.
+
+Machine Learning: The computer learns patterns from data.
+
+Next, we'll learn the three main types of Machine Learning:
+Supervised Learning
+
+Unsupervised Learning
+
+Reinforcement Learning
+
+These are fundamental concepts to understand before moving into Deep Learning and LLMs.
+
+
+ok
+
+3. Types of Machine Learning
+Machine Learning is mainly divided into three types:
+
+Supervised Learning
+
+Unsupervised Learning
+
+Reinforcement Learning
+
+Let's understand each with simple examples.
+
+1. Supervised Learning
+Definition: The computer learns from labelled data, where the correct answers are already provided.
+
+Example: Identifying spam emails
+
+We provide the computer with examples:
+
+Email
+
+Label
+
+Win a free iPhone!
+
+Spam
+
+Meeting scheduled for tomorrow
+
+Not Spam
+
+Claim your cash prize!
+
+Spam
+
+Project report attached
+
+Not Spam
+
+The computer learns patterns from these examples and predicts whether a new email is spam.
+
+AI - ML - Supervised Learning
+ 
+Key point: Training data contains both input and correct output (label).
+
+2. Unsupervised Learning
+Definition: The computer learns patterns from data without being given predefined labels or correct answers.
+
+Example: Customer grouping
+
+Imagine an online shopping company has thousands of customers.
+
+It provides customer purchase information to an ML model.
+
+The model automatically identifies groups such as:
+
+Group A: Customers who frequently purchase electronics.
+
+Group B: Customers who frequently purchase clothing.
+
+Group C: Customers who frequently purchase groceries.
+
+Customer Segmentation – What It Is, Why It Matters, and How to Get It Right | Mailmunch
+ 
+Key point: The model discovers hidden patterns or groups in the data.
+
+3. Reinforcement Learning
+Definition: The computer learns by interacting with an environment and receiving rewards or penalties based on its actions.
+
+Example: Teaching a computer to play chess
+
+The computer makes a move.
+
+It observes the result.
+
+Good decisions contribute to rewards.
+
+Poor decisions can lead to penalties.
+
+Over time, it learns strategies to improve its performance.
+
+AI and ML
+ 
+Key point: Learning happens through trial and error using rewards and penalties.
+
+Quick comparison
+Type
+
+How it learns
+
+Example
+
+Supervised
+
+Labelled data
+
+Spam detection
+
+Unsupervised
+
+Unlabelled data
+
+Customer grouping
+
+Reinforcement
+
+Rewards and penalties
+
+Chess-playing AI
+
+Test your understanding
+Question 1. An AI model learns to identify cats using 10,000 labelled cat and dog images. Which type is this?
+
+
+Supervised Learning
+
+Unsupervised Learning
+
+Reinforcement Learning
+Correct!
+
+Question 2. An AI model groups customers based on shopping behaviour without predefined categories. Which type is this?
+
+
+Supervised Learning
+
+Unsupervised Learning
+
+Reinforcement Learning
+Correct!
+
+Question 3. An AI agent learns to play a game through rewards and penalties. Which type is this?
+
+
+Supervised Learning
+
+Unsupervised Learning
+
+Reinforcement Learning
+Correct!
+
+Score: 3/3
+Next topic: What is Deep Learning (DL)?
+
+We'll understand how neural networks help computers learn more complex patterns, and how this technology eventually leads us to LLMs.
+
+
+ok
+
+4. What is Deep Learning (DL)?
+Deep Learning (DL) is a subset of Machine Learning that uses artificial neural networks with multiple layers to learn complex patterns from large amounts of data.
+
+In simple terms, Deep Learning helps computers learn more complicated things, such as recognising faces, understanding speech, identifying objects, and processing language.
+
+1. Simple example
+Imagine teaching a computer to recognise a cat.
+
+You provide thousands of cat images.
+
+The Deep Learning model gradually learns to identify:
+
+Basic patterns such as lines and edges.
+
+Shapes such as ears and eyes.
+
+Complex features such as a cat's face.
+
+Overall patterns that help identify a cat.
+
+ML Foundations for AI Engineers | by Shaw Talebi | Data Science Collective
+ 
+2. How does Deep Learning work?
+Deep Learning uses something called an Artificial Neural Network (ANN).
+
+A neural network consists of interconnected layers:
+
+Input Layer
+
+Receives input data, such as an image
+
+Hidden Layers
+
+Learn patterns and features from data
+
+Output Layer
+
+Produces a prediction, such as Cat
+
+The more layers a neural network has, the more complex patterns it can potentially learn.
+
+3. Difference between Machine Learning and Deep Learning
+Machine Learning
+
+Deep Learning
+
+Broader range of learning algorithms
+
+Uses multilayer neural networks
+
+Often requires manual feature selection
+
+Can automatically learn useful features
+
+Can work with smaller datasets
+
+Often benefits from large datasets
+
+Can require less computing power
+
+Often requires more computing power
+
+4. Real-world applications of Deep Learning
+Isometric unlocking smartphone with biometric facial identification, biometric identification, facial recognition system concept. Vector illustration for business, infographic, banner
+ 
+Face Recognition
+
+Identifies people from facial images.
+
+Computer vision | Theory
+ 
+Self-driving Cars
+
+Recognises roads, vehicles and pedestrians.
+
+Voice recognition. Intellectual voice personal assistant. oncept diagram.
+ 
+Speech Recognition
+
+Converts spoken language into text.
+
+胸部レントゲンAI読影システムを導入して。　　　　　　　　　　　　　　　　　　現場で見えてきた「早期発見のリアル」と「これからの課題」｜つく
+ 
+Medical Image Analysis
+
+Helps identify patterns in medical scans.
+
+5. Let's understand the relationship
+Artificial Intelligence (AI)
+
+Machines performing intelligent tasks
+
+Machine Learning (ML)
+
+Learning patterns from data
+
+Deep Learning (DL)
+
+Learning using multilayer neural networks
+
+Large Language Models (LLMs)
+
+Deep learning models focused on language
+
+Quick knowledge check
+1. What technology does Deep Learning primarily use?
+
+
+Decision trees
+
+Artificial Neural Networks
+
+Simple programming rules
+Correct!
+
+2. Which layer receives the original data?
+
+
+Output layer
+
+Hidden layer
+
+Input layer
+Correct!
+
+3. Deep Learning is a subset of which field?
+
+
+Machine Learning
+
+Natural Language Processing
+
+Database Management
+Correct!
+
+Your score: 3/3
+
+Next topic: Artificial Neural Networks (ANN)
+Before moving to NLP and LLMs, let's understand neural networks properly:
+
+What is a neuron?
+
+What are weights and biases?
+
+What are activation functions?
+
+How does a neural network learn?
+
+These concepts will help you understand how modern LLMs work.
+
+
+ok
+
+5. Artificial Neural Networks (ANN)
+An Artificial Neural Network (ANN) is a computing model inspired by the way biological neurons in the human brain communicate.
+
+It consists of interconnected artificial neurons that process information and learn patterns from data.
+
+In simple terms, a neural network learns by processing information through interconnected layers.
+
+1. What is a Neuron?
+A neuron is the basic building block of a neural network.
+It receives inputs, performs mathematical calculations, and produces an output.
+
+Example: Predicting a house price
+A neuron might receive:
+House size.
+Number of bedrooms.
+Location.
+Age of the house.
+It processes these inputs and contributes to predicting the house price.
+
+How does a Neural Network work?
+A neural network generally consists of three types of layers:
+
+Input Layer: Receives the data.
+Hidden Layers: Process information and identify patterns.
+Output Layer: Produces the final prediction.
+
+Important concepts in Neural Networks
+There are four important concepts to understand.
+
+A. Weights
+Weights determine how important each input is to the calculation.
+For example, when predicting house prices, house size might have
+a greater influence than the number of bedrooms.
+
+B. Bias
+Bias is an additional numerical value that helps the neuron adjust its output.
+
+C. Activation Function
+An activation function determines how a neuron transforms its calculated input into an output.
+
+Examples:
+ReLU
+Sigmoid
+Tanh
+Softmax
+
+D. Learning
+The network adjusts its weights and biases during training to reduce prediction errors.
+
+
+Natural Language Processing (NLP).
+
+What is Natural Language Processing (NLP)?
+Natural Language Processing (NLP) is a branch of Artificial Intelligence that enables 
+computers to understand, interpret, process, and generate human languages.
+
+In simple terms, NLP helps computers work with languages like English, Tamil, Hindi, and many others.
+
+1. Why do we need NLP?
+Humans communicate using language, but computers work with numerical representations.
+
+NLP helps bridge this gap between human language and computers.
+
+Example:
+You ask Siri:
+"What is the weather today?"
+NLP helps the system process your sentence, identify your intention, and generate an appropriate response.
+
+Important NLP concepts
+Let's understand some fundamental concepts.
+
+A. Text Processing
+Preparing text so that computers can analyse it.
+
+Example:
+Original sentence:
+I am Learning Artificial Intelligence!
+After basic cleaning:
+i am learning artificial intelligence
+
+B. Tokenization
+Breaking text into smaller pieces called tokens.
+
+Example:
+Sentence: I love Artificial Intelligence
+Tokens:
+["I", "love", "Artificial", "Intelligence"]
+
+C. Stop Word Removal
+Removing commonly occurring words that may not be useful for a particular NLP task.
+
+Example:
+Original: I am learning AI
+After stop word removal:
+learning AI
+Note: Stop words are not always removed; it depends on the task.
+
+D. Stemming and Lemmatization
+Reducing words to their root or base form.
+
+Original word       Reduced form
+
+Playing                 Play
+Played                  play
+Studies                 Study
+Running                 Run
+
+Stemming uses simple word-reduction rules,
+while lemmatization uses linguistic knowledge to identify the base word
+
+5. How NLP connects to LLMs
+This is an important relationship:
+NLP is the broader field of working with human language using computers.
+Machine Learning provides methods for learning language patterns from data.
+Deep Learning enables more sophisticated language models.
+Transformers are a neural network architecture that powers many modern LLMs.
+LLMs use these technologies to understand and generate language.
+
+
+What are Transformers?
+
+
+
+
+What are Large Language Models (LLMs)?
+
+How are LLMs trained?
+
+How does ChatGPT work?
+
+
+A. LLM fundamentals :-
+===================
+
+1. What is a large language model (LLM)?
+
+
+
+
+2. How does an LLM generate a response at a high level?
+3. What are tokens, and why do token counts matter?
+4. What is a context window?
+5. What is temperature, and how does it affect output?
+6. What is the difference between a system prompt and a user prompt?
+7. What is prompt engineering?
+8. What are hallucinations in LLMs?
+9. What is the difference between an LLM API and hosting a model yourself?
+10. What is the difference between inference and training?
+11. What is fine-tuning?
+12. What is the difference between RAG and fine-tuning?
+13. What are multimodal models?
+14. What is structured output, and why is it useful?
+15. What causes an LLM API request to fail, and how would you handle the failure?
